@@ -1,0 +1,151 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    width: 100%;
+}
+
+.main-container {
+    border-bottom: 1px solid #e2e2e2;
+    display: flex;
+    height: 100vh;
+}
+
+.container-first,
+.container-second {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.container-first {
+    border-right: 1px solid #e2e2e2;
+    width: 51%;
+    padding: 70px;
+}
+
+.container-logo {
+  position: absolute;
+  top: 55px;  
+  left: 60px;
+}
+
+h1 {
+    margin: 50px 0 0 35px;
+    font-weight: 410;
+    font-size: 35px;
+    line-height: 60px;
+    color: #000;
+}
+
+.title {
+    font-weight: 410;
+    background: linear-gradient(90deg, #f3862d, #ec1676);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.model {
+    width: 60%;
+}
+
+.container-second {
+    border-left: 1px solid #e2e2e2;
+    width: 48%;
+}
+
+p {
+    font-size: 17px;
+    font-weight: 600;
+    color: #000;
+    margin-top: 80px;
+    align-self: flex-start; 
+    margin: 40px 0 0 60px; 
+}
+
+.login {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+}
+
+.input {
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid #b8b5b5;
+    margin: 5px;
+    font-size: 15px;
+    font-weight: 550;
+    width: 550px;
+}
+
+.btn {
+    background-color: #126cd3;
+    border: none;
+    border-radius: 25px;
+    height: 40px;
+    color: #fff;
+    font-size: 16px;
+    padding: 10px;
+    margin-top: 15px;
+}
+
+.link-password {
+    background-color: #fff;
+    border: none;
+    border-radius: 25px;
+    height: 40px;
+    color: #000;
+    font-size: 15px;
+    text-decoration: none;
+    padding: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.link-facebook {
+    margin-top: 30px;
+    display: flex;
+    align-items: center;  
+    justify-content: center;
+    gap: 8px;
+    background-color: #fff;
+    border: 1px solid #d1cfcf;
+    border-radius: 25px;
+    height: 40px;
+    color: #000;
+    font-size: 16px;
+    text-decoration: none;
+    padding: 10px;
+    margin-top: 50px;
+}
+
+.link-create {
+    background-color: #fff;
+    border: 1px solid #3c83d4;
+    border-radius: 25px;
+    height: 40px;
+    color: #3c83d4;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    padding: 10px;
+    margin-top: 8px;
+}
+
+.link-password:hover,
+.link-facebook:hover,
+.link-create:hover {
+  background-color: #f0ebeb;
+  transition: 0.3s;
+}
+
+.meta {
+    width: 80px;
+}
